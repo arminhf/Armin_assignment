@@ -1,0 +1,8 @@
+# Some issues with git
+.gitignore
+
+# Stores sensitive keys
+local.properties
+
+# exclude from AI to personally verify behaviour
+ReadingTrackerTests.kt
